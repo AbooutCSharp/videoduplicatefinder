@@ -1,3 +1,10 @@
+## Fork 同步记录 · 2026-12-22
+
+- 同步前的 Fork 提交为 [`fb04deb4ef67550d27c4b92d4c4e1a4b94ad0708`](https://github.com/0x90d/videoduplicatefinder/commit/fb04deb4ef67550d27c4b92d4c4e1a4b94ad0708)。
+- 当前基于正式发布版 v4.1.1，对应提交为 [`21ec967e2e108bb9a2f09f937be000fb1e2c3615`](https://github.com/0x90d/videoduplicatefinder/commit/21ec967e2e108bb9a2f09f937be000fb1e2c3615)。
+
+----
+
 # Video Duplicate Finder
 Video Duplicate Finder is a cross-platform software to find duplicated video (and image) files on hard disk based on similarity. Unlike other duplicate finders this one also finds duplicates which have a different resolution, frame rate and even watermarked.
 
