@@ -1,7 +1,8 @@
 ## Fork 同步记录 · 2026-12-22
 
 - 同步前的 Fork 提交为 [`fb04deb4ef67550d27c4b92d4c4e1a4b94ad0708`](https://github.com/0x90d/videoduplicatefinder/commit/fb04deb4ef67550d27c4b92d4c4e1a4b94ad0708)。
-- 当前基于正式发布版 v4.1.1，对应提交为 [`21ec967e2e108bb9a2f09f937be000fb1e2c3615`](https://github.com/0x90d/videoduplicatefinder/commit/21ec967e2e108bb9a2f09f937be000fb1e2c3615)。
+- 回溯版本采用正式发布版 v4.1.1，对应提交为 [`21ec967e2e108bb9a2f09f937be000fb1e2c3615`](https://github.com/0x90d/videoduplicatefinder/commit/21ec967e2e108bb9a2f09f937be000fb1e2c3615)。
+- 当前代码已同步至 0x90d/videoduplicatefinder 的 master 分支提交 [`e2e163ee53f4250b7e91daf2d9149dda2ee97e06`](https://github.com/0x90d/videoduplicatefinder/commit/e2e163ee53f4250b7e91daf2d9149dda2ee97e06)。除本段记录外，文件内容与该提交一致。
 
 ----
 
@@ -92,8 +93,8 @@ Available packages per platform:
 
 ### Requirements
 
-FFmpeg and FFprobe are required. On first launch VDF attempts to download them automatically.
-Native FFmpeg binding requires FFmpeg 8.x shared libraries (not the master branch).
+FFmpeg and FFprobe are required. On first launch VDF attempts to download them automatically (Windows and Linux, x64 and ARM64; on macOS install them with Homebrew: `brew install ffmpeg`).
+Native FFmpeg binding requires FFmpeg 9.x shared libraries (not the master branch). If it finds the FFmpeg 8 an older VDF downloaded, it says so and offers the FFmpeg 9 download.
 
 #### Windows
 Download the latest FFmpeg GPL shared package from https://ffmpeg.org/download.html
@@ -382,8 +383,8 @@ The optional AI components are downloaded separately on first use and carry thei
 - [DINOv2](https://github.com/facebookresearch/dinov2) (Meta AI, Apache-2.0) — the image embedding model behind AI matching, used as the int8-quantized ONNX export from [Xenova/dinov2-small](https://huggingface.co/Xenova/dinov2-small) (mirrored on this repo's [ai-models-v1 release](https://github.com/0x90d/videoduplicatefinder/releases/tag/ai-models-v1))
 
 # Building
-- .NET 10.x
-- Visual Studio 2022 or later is recommended
+- .NET 11.x
+- Visual Studio 2026 (18.7) or later is recommended, the .NET 11 SDK needs MSBuild 18.7
 
 # Contributing
 - Create a pull request for each addition or fix — do not merge them into one PR
